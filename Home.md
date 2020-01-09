@@ -8,6 +8,9 @@ Welcome to the garden4 wiki!
 SLACK_API_TOKEN = xoxp-...
 CHANNEL_ID = CNP...
 
+START_DATE = 2019-10-10
+GARDENING_DAYS = 100
+
 [MONGO]
 DATABASE = garden
 HOST = localhost
