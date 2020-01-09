@@ -8,8 +8,8 @@ Welcome to the garden4 wiki!
 SLACK_API_TOKEN = xoxp-...
 CHANNEL_ID = CNP...
 
-START_DATE = 2019-10-10
-GARDENING_DAYS = 100
+START_DATE = 2019-10-10 # 시작일
+GARDENING_DAYS = 100 # 진행일수
 
 [MONGO]
 DATABASE = garden
@@ -17,7 +17,7 @@ HOST = localhost
 PORT = 27017
 
 [GITHUB]
-USERS = junho85,user2,user3
+USERS = junho85,user2,user3 # github id 들
 ```
 
 ## WEB
@@ -138,4 +138,17 @@ e.g. mac osx
 * cron 로그 확인
 ```
 sudo tail -n 100 /var/log/syslog -f
+```
+
+## 배포
+환경 마다 다르겠지만 내 호스팅 예
+
+### apache httpd wsgi 환경
+최신 버전으로 올리고 apache httpd 를 재시작 해 준다.
+```
+git pull
+```
+
+```
+systemctl restart apache2
 ```
