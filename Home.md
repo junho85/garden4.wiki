@@ -1,10 +1,10 @@
-Welcome to the garden4 wiki!
+정원사들 시즌4 출석부
 
-## 설정. config.ini, users.yaml
+## 01.설정. config.ini, users.yaml
 [01.configuration](https://github.com/junho85/garden4/wiki/01.configuration)
 
-## Django 세팅
-* [02.Django](https://github.com/junho85/garden4/wiki/02.Django)
+## 02.Django 세팅
+[02.Django](https://github.com/junho85/garden4/wiki/02.Django)
 
 
 ## API
