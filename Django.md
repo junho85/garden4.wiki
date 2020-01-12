@@ -1,0 +1,45 @@
+## git clone
+```
+git clone git@github.com:junho85/garden4.git
+cd garden4/garden4-backend
+```
+
+## virtualenv 환경 세팅
+virtualenv 가 없다면 먼저 설치 해 줍니다. (있다면 패스)
+```
+pip3 install virtualenv
+```
+
+virtualenv 로 python3 환경을 세팅합니다.
+```
+python3 -m virtualenv venv
+source env/bin/activate
+```
+
+## moules installation
+필요한 모듈들을 설치해줍니다. requirements 에 필요한 모듈들이 기입되어 있습니다.
+```
+pip install -r requirements.txt
+```
+
+pip 로 하나하나 직접 설치 해 줄수도 있습니다.
+```
+pip install slackclient
+pip install Django
+pip install pymongo
+...
+```
+
+## django 구동
+django 구동
+```
+python manage.py runserver
+```
+
+기본 8000 인데 ufw 방화벽 오픈 하고 싶은 경우
+```
+sudo ufw allow 8000
+```
+
+### PyCharm 에서 세팅 하는 방법
+* Preferences -> Languages & Frameworks -> Django 에서 Enable Django Support
