@@ -36,6 +36,16 @@ django 구동
 python manage.py runserver
 ```
 
+이건 뭔 차이더라
+```
+python manage.py runserver 0:8000 
+```
+
+서버가 구동 되면 아래 주소로 접속 해 봅니다.
+[http://localhost:8000/attendance/](http://localhost:8000/attendance/)
+
+config.ini 와 users.yaml 설정이 안되어 있으면 오류페이지가 나타납니다.
+
 기본 8000 인데 ufw 방화벽 오픈 하고 싶은 경우
 ```
 sudo ufw allow 8000
