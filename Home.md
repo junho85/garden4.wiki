@@ -1,30 +1,11 @@
 Welcome to the garden4 wiki!
 
-## config.ini
-* path: garden4-backend/attendance/config.ini
-```
-; config.ini
-[DEFAULT]
-SLACK_API_TOKEN = xoxp-...
-CHANNEL_ID = CNP...
+## 설정. config.ini, users.yaml
+[01.configuration](https://github.com/junho85/garden4/wiki/01.configuration)
 
-START_DATE = 2019-10-10 # 시작일
-GARDENING_DAYS = 100 # 진행일수
+## Django 세팅
+* [02.Django](https://github.com/junho85/garden4/wiki/02.Django)
 
-[MONGO]
-DATABASE = garden
-HOST = localhost
-PORT = 27017
-
-[GITHUB]
-USERS = junho85,user2,user3 # github id 들
-```
-
-## WEB
-```
-python manage.py runserver 0:8000 
-```
-* http://localhost:8000/attendance/
 
 ## API
 * /attendance/users/ - 참석자 리스트를 불러옵니다.
